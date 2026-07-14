@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "pharmax-pharmacy-ai-design-system-mrk83jnt",
+  "title": "PharmaX Pharmacy AI Design System",
+  "version": "0.1.0",
+  "description": "薬局AIエージェントのLP、営業資料、製品紹介画面で、同じ判断と同じ責任境界を一貫して伝えるためのデザインシステム。",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
