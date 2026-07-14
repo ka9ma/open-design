@@ -1,0 +1,19 @@
+{
+  "candidateId": "07e09c6b-5a23-4d9c-846f-96c74a35dab4",
+  "projectId": "brand-product-1e9b4c",
+  "runId": "8c0a7570-96b9-480f-bbc2-52b7730913db",
+  "conversationId": "04fcb6a3-a16c-4d4c-a677-35a29c934038",
+  "provenance": {
+    "summary": "Detected from design-system.md after a successful run.",
+    "detectedAt": 1784007091411
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "design-system.md",
+      "label": "design-system.md",
+      "size": 9116,
+      "copied": true
+    }
+  ]
+}
